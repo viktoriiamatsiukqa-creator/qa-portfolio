@@ -6,3 +6,6 @@ Manual testing practice projects.
 - [Foxtrot online store: user flow](checklists/Foxtrot_Test_Checklist_.pdf)
   - 24 checks: 22 passed, 2 failed
   - Found: pagination defect in search results
+- [Netflix payment form: input validation](checklists/Netflix_Payment_Checklist.pdf)
+ - 26 checks: 23 passed, 3 failed
+ - Found: defects in card number, expiration date and CVV fields
