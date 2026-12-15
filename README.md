@@ -19,3 +19,10 @@ Manual testing practice projects.
   - Endpoints: POST /user, GET /user/{username}, GET /user/login.
   - Found: no authorization required, no type validation for username, login accepts invalid credentials.
   - Note: Petstore is a demo API, so some of this behavior is expected.
+ 
+## Test cases
+
+- [Foxtrot online store: search and filtering](test-cases/Foxtrot_Test_Cases.pdf)
+ - 10 test cases written in TestRail, with screenshots for each step.
+ - Search: full name, partial name, special characters, leading spaces, empty field.
+ - Filtering: brand, price range, three filters at once, removing one filter, clearing filters.
