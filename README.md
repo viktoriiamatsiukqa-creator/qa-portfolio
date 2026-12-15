@@ -32,3 +32,8 @@ Manual testing practice projects.
 - [Foxtrot online store: checkout form](test-cases/Checkout_Test_Cases.pdf)
   - 8 test cases using equivalence partitioning, boundary value analysis, pairwise testing and error guessing.
   - Test run: 8 of 8 passed.
+ 
+## Bug reports
+
+- [exe.ua online store: filters, search, localization](bug-reports/Bug_Reports_exe_ua.pdf)
+  - 5 bug reports.
